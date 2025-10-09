@@ -21,8 +21,7 @@ public class RemoteMovieReader implements MovieReader , Closeable {
 
     private URLConnection createConnection() throws IOException {
         URL url = new URL("https://datasets.imdbws.com/title.basics.tsv.gz");
-        URLConnection connection = url.openConnection();
-        return connection;
+        return url.openConnection();
     }
 
 
